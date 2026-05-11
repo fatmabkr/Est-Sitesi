@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resources, login portal, student clubs, and campus facilities for ESTU students.">
+    <meta name="author" content="Fatma Bakır">
+    
+    <title>Student Life & Resources - Eskişehir Technical University</title>
+    
+    <link rel="icon" type="image/png" href="icon.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        /* Consistent with other pages */
+        .header-top { background-color: #fff; padding: 20px 0; border-bottom: 4px solid #800000; }
+        .header-title { font-size: calc(1rem + 1vw); font-weight: 800; color: #333; }
+
+    
+        .sidebar { background-color: #f8f9fa; border-right: 1px solid #dee2e6; padding-top: 30px; }
+        @media (min-width: 768px) { .sidebar { min-height: 100vh; } }
+        
+        .nav-link.active { 
+            font-size: 1.5rem; 
+            font-weight: bold; 
+            color: #0d6efd !important; 
+            background-color: #e9ecef; 
+            border-radius: 8px; 
+        }
+
+        /* Subheadings on Hover */
+        .sub-menu {
+            display: none;
+            list-style: none;
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+        .nav-item:hover .sub-menu { display: block; }
+        .sub-link {
+            font-size: 1rem;
+            color: #6c757d;
+            text-decoration: none;
+            display: block;
+            padding: 5px 0;
+            transition: 0.2s;
+        }
+        .sub-link:hover { color: #800000; padding-left: 5px; }
+
+    
+        .info-card {
+            background-color: #fff;
+            border-radius: 12px;
+            border-top: 4px solid #800000;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            height: 100%;
+            transition: transform 0.3s;
+        }
+        .info-card:hover { transform: translateY(-5px); }
+        .bordo-text { color: #800000; font-weight: bold; }
+
+        footer { padding: 2rem 0; background-color: #f8f9fa; border-top: 1px solid #dee2e6; margin-top: 4rem; }
+    </style>
+</head>
+<body>
+
+<header class="header-top shadow-sm">
+    <div class="container d-flex flex-row-reverse align-items-center justify-content-between">
+        <img src="logo.png" alt="ESTU Logo" style="max-height: 60px;">
+        <h1 class="header-title text-uppercase mb-0">ESKİŞEHİR TECHNICAL UNIVERSITY</h1>
+    </div>
+</header>
+
+<div class="container-fluid">
+    <div class="row">
+        <nav class="col-12 col-md-3 col-lg-2 sidebar">
+            <img src="icon.png" alt="ESTU Icon" class="d-block mx-auto mb-4" style="max-width: 60px;">
+            <ul class="nav flex-column gap-2 text-center text-md-start px-3 text-uppercase">
+                <li class="nav-item"><a class="nav-link text-dark" href="home.html">HOME</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="university.html">UNIVERSITY</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="academics.html">ACADEMICS</a></li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="students.html">STUDENTS</a>
+                    <ul class="sub-menu">
+                        <li><a href="login.html" class="sub-link text-lowercase">• Student Login</a></li>
+                        <li><a href="documents.html" class="sub-link text-lowercase">• Documents</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link text-dark" href="campuslife.html">CAMPUS LIFE</a></li>
+            </ul>
+        </nav>
+
+        <main class="col-12 col-md-9 col-lg-10 px-md-5 bg-light">
+            <article class="py-5">
+                <h2 class="fw-bold mb-4 border-bottom pb-2">Student Life & Resources</h2>
+                
+                <section class="mb-5">
+                    <h3 class="h5 fw-bold bordo-text mb-3">ESTU IN NUMBERS</h3>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="info-card">
+                                <h4 class="h6 fw-bold">TOTAL STUDENTS</h4>
+                                <p class="h3 fw-bold text-dark">15,478</p>
+                                <p class="small text-muted">Undergraduate & Associate Programmes</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="info-card">
+                                <h4 class="h6 fw-bold">GRADUATE PROGRAMMES</h4>
+                                <p class="h3 fw-bold text-dark">85</p>
+                                <p class="small text-muted">Master's & PhD Degrees</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="info-card">
+                                <h4 class="h6 fw-bold">NUMBER OF ACADEMICS</h4>
+                                <p class="h3 fw-bold text-dark">1,245</p>
+                                <p class="small text-muted">Expert Faculty Members</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="info-card shadow-sm bg-white">
+                            <h3 class="h5 fw-bold bordo-text mb-3">Student Clubs</h3>
+                            <ul class="list-unstyled">
+                                <li class="py-1">✓ Theater Club</li>
+                                <li class="py-1">✓ Photography Club</li>
+                                <li class="py-1">✓ Robotics & IT Club</li>
+                                <li class="py-1">✓ Aviation & Sky Sports</li>
+                                <li class="py-1">✓ Music & Arts Society</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="info-card shadow-sm bg-white">
+                            <h3 class="h5 fw-bold bordo-text mb-3">Sports Facilities</h3>
+                            <p class="small">Modern complexes for all students:</p>
+                            <ul class="list-unstyled">
+                                <li class="py-1">✓ Indoor Sports Hall</li>
+                                <li class="py-1">✓ Olympic Swimming Pool</li>
+                                <li class="py-1">✓ Tennis Courts & Soccer Fields</li>
+                                <li class="py-1">✓ Specialized Fitness Centers</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </article>
+        </main>
+    </div>
+</div>
+
+<footer class="text-center">
+    <div class="container">
+        <p class="mb-1 fw-bold">&copy; 2026 Eskişehir Technical University. All Rights Reserved.</p>
+        <p class="text-secondary small">Authorship: <strong>Fatma Bakır</strong></p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

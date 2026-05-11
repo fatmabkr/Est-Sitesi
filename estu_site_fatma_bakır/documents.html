@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official student forms and downloadable documents for Eskişehir Technical University.">
+    <meta name="author" content="Fatma Bakır">
+    <title>Documents - Eskişehir Technical University</title>
+    
+    <link rel="icon" type="image/png" href="icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        .header-top { background-color: #fff; padding: 15px 0; border-bottom: 4px solid #800000; }
+        .header-title { font-size: calc(1rem + 1vw); font-weight: 800; color: #333; }
+        .sidebar { background-color: #f8f9fa; border-right: 1px solid #dee2e6; padding-top: 30px; }
+        @media (min-width: 768px) { .sidebar { min-height: 100vh; } }
+        .nav-link.active { font-size: 1.5rem; font-weight: bold; color: #0d6efd !important; background-color: #e9ecef; border-radius: 8px; }
+        .doc-section { background-color: #fff; border-radius: 15px; padding: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 30px; }
+        .bordo-title { color: #800000; font-weight: 800; border-bottom: 2px solid #800000; padding-bottom: 8px; margin-bottom: 20px; text-transform: uppercase; }
+        .download-item { display: flex; align-items: center; justify-content: space-between; padding: 12px 15px; color: #212529; text-decoration: none; border-bottom: 1px solid #eee; transition: 0.3s; }
+        .download-item:hover { background-color: #f8f9fa; color: #800000; padding-left: 20px; }
+        .badge-bordo { background-color: #800000 !important; color: white !important; font-weight: bold; padding: 5px 12px; border-radius: 6px; font-size: 0.75rem; min-width: 65px; text-align: center; }
+        footer { padding: 2rem 0; background-color: #f8f9fa; border-top: 1px solid #dee2e6; margin-top: 3rem; }
+    </style>
+</head>
+<body class="bg-light">
+
+<header class="header-top shadow-sm">
+    <div class="container d-flex flex-row-reverse align-items-center justify-content-between">
+        <img src="logo.png" alt="ESTU Logo" style="max-height: 55px;">
+        <h1 class="header-title text-uppercase mb-0">ESKİŞEHİR TECHNICAL UNIVERSITY</h1>
+    </div>
+</header>
+
+<div class="container-fluid">
+    <div class="row">
+        <nav class="col-12 col-md-3 col-lg-2 sidebar">
+            <ul class="nav flex-column gap-2 text-center text-md-start px-3 text-uppercase">
+                <li class="nav-item"><a class="nav-link text-dark" href="home.html">HOME</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="university.html">UNIVERSITY</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="academics.html">ACADEMICS</a></li>
+                <li class="nav-item"><a class="nav-link active" href="students.html">STUDENTS</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="campuslife.html">CAMPUS LIFE</a></li>
+            </ul>
+        </nav>
+
+        <main class="col-12 col-md-9 col-lg-10 p-4 p-md-5">
+            <h2 class="fw-bold mb-4">FORMS AND DOCUMENTS</h2>
+            
+            <div class="doc-section">
+                <h3 class="h6 bordo-title">Academic Directives</h3>
+                <div class="list-group list-group-flush">
+                    <a href="files/academic_advising.pdf" download class="download-item">
+                        <span style="color: #800000;">Academic Advising Directive</span>
+                        <span class="badge-bordo">PDF</span>
+                    </a>
+                    <a href="files/science_technoly_and_design_awards.pdf" download class="download-item">
+                        <span style="color: #800000;">Science, Technology and Design Awards Directive</span>
+                        <span class="badge-bordo">PDF</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="doc-section">
+                <h3 class="h6 bordo-title">General Student Forms</h3>
+                <div class="list-group list-group-flush">
+                    <a href="files/course_compensation_form.docx" download class="download-item">
+                        <span>Course Compensation Form</span>
+                        <span class="badge-bordo">DOCX</span>
+                    </a>
+                    <a href="files/registration_freeze.docx" download class="download-item">
+                        <span>Registration Freeze Request Form</span>
+                        <span class="badge-bordo">DOCX</span>
+                    </a>
+                    <a href="files/id_card_lost.xlsx" download class="download-item">
+                        <span>Lost ID Card Notification Form</span>
+                        <span class="badge-bordo">XLSX</span>
+                    </a>
+                    <a href="files/transcript_request.docx" download class="download-item">
+                        <span>Transcript Request Application Form</span>
+                        <span class="badge-bordo">DOCX</span>
+                    </a>
+                    <a href="files/event_information.docx" download class="download-item">
+                        <span>Event Information Form</span>
+                        <span class="badge-bordo">DOCX</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="doc-section">
+                <h3 class="h6 bordo-title">Incident Reports</h3>
+                <div class="list-group list-group-flush">
+                    <a href="files/incident_report.docx" download class="download-item">
+                        <span>Incident Report</span>
+                        <span class="badge-bordo">DOCX</span>
+                    </a>
+                    <a href="files/work_disruption.docx" download class="download-item">
+                        <span>Work Disruption Report</span>
+                        <span class="badge-bordo">DOCX</span>
+                    </a>
+                    <a href="files/late_arrival.docx" download class="download-item">
+                        <span>Late Arrival Report</span>
+                        <span class="badge-bordo">DOCX</span>
+                    </a>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+
+<footer class="text-center py-4">
+    <p class="mb-0 fw-bold">&copy; 2026 Eskişehir Technical University. Created by Fatma Bakır</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

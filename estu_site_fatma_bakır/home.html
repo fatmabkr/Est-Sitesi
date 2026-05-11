@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official homepage of Eskişehir Technical University. Explore our campus, academic excellence, and latest news.">
+    <meta name="author" content="Fatma Bakır">
+    
+    <title>Home - Eskişehir Technical University</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        
+        .header-top { 
+            background-color: #fff; 
+            padding: 20px 0; 
+            border-bottom: 3px solid #800000; 
+            text-align: center;
+        }
+        .header-logo-top { max-height: 45px; width: auto; margin-bottom: 5px; }
+        .header-title { 
+            font-size: clamp(1rem, 4vw, 1.6rem); 
+            font-weight: 800; 
+            letter-spacing: 1px; 
+            color: #333; 
+        }
+
+        .sidebar { 
+            background-color: #f8f9fa; 
+            border-right: 1px solid #dee2e6; 
+            padding-top: 25px;
+        }
+        @media (min-width: 768px) {
+            .sidebar { min-height: 100vh; }
+        }
+
+        /* Selected tab larger font size  */
+        .nav-link.active { 
+            font-size: 1.5rem; 
+            font-weight: bold; 
+            color: #0d6efd !important; 
+            background-color: #e9ecef; 
+            border-radius: 8px; 
+        }
+
+        /*  Image Zoom Effect on Mouse Over */
+        .uni-image-wrapper { 
+            overflow: hidden; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+            max-width: 100%; 
+            margin: 2rem auto; 
+        }
+        .uni-image { 
+            width: 100%; 
+            transition: transform 0.5s ease; 
+            cursor: pointer; 
+            display: block;
+        }
+        .uni-image:hover { 
+            transform: scale(1.1); /* Zoom effect */
+        }
+
+        /* Announcements List  */
+        .announcement-list .list-group-item { 
+            transition: 0.3s ease; 
+            color: #444 !important; 
+            padding: 1.2rem 1.5rem;
+            text-decoration: none;
+        }
+        .announcement-list .list-group-item:hover { 
+            background-color: #fdf2f2; 
+            color: #800000 !important; 
+            border-left: 5px solid #800000; 
+        }
+
+        footer { 
+            padding: 1.5rem 0; 
+            background-color: #f8f9fa; 
+            border-top: 1px solid #dee2e6; 
+            margin-top: 3rem; 
+        }
+    </style>
+</head>
+<body>
+
+<header class="header-top shadow-sm">
+    <div class="container">
+        <img src="logo.png" alt="ESTU Logo" class="header-logo-top">
+        <h1 class="header-title mb-0 text-uppercase">ESKİŞEHİR TECHNICAL UNIVERSITY</h1>
+    </div>
+</header>
+
+<div class="container-fluid">
+    <div class="row">
+        <nav class="col-12 col-md-3 col-lg-2 sidebar">
+            <img src="icon.png" alt="ESTU Icon" class="d-block mx-auto mb-3" style="max-width: 60px;">
+            <ul class="nav flex-column gap-2 text-center text-md-start px-3 text-uppercase">
+                <li class="nav-item"><a class="nav-link active" href="home.html">HOME</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="university.html">UNIVERSITY</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="academics.html">ACADEMICS</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="students.html">STUDENTS</a></li>
+                <li class="nav-item"><a class="nav-link text-dark" href="campuslife.html">CAMPUS LIFE</a></li>
+            </ul>
+        </nav>
+
+        <main class="col-12 col-md-9 col-lg-10 px-3 px-md-5 bg-light">
+            <section class="py-4">
+                
+                <div class="uni-image-wrapper">
+                    <img src="Campus.jpeg" alt="Aerial View of ESTU Campus" class="uni-image">
+                </div>
+
+                <div class="card shadow-sm border-0 announcement-list mb-5">
+                    <div class="card-header bg-white py-3 border-bottom">
+                        <h3 class="h5 mb-0 fw-bold text-dark text-uppercase">University Announcements</h3>
+                    </div>
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item list-group-item-action">2026 Spring Semester Registration Period Begins</a>
+                        <a href="#" class="list-group-item list-group-item-action">Upcoming Seminar: Innovation in Computer Engineering</a>
+                        <a href="#" class="list-group-item list-group-item-action">Library Operating Hours Updated for Final Exams</a>
+                        <a href="#" class="list-group-item list-group-item-action">International Students Orientation Program Schedule</a>
+                        <a href="#" class="list-group-item list-group-item-action">National Internship Program Applications are Open</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</div>
+
+<footer class="text-center">
+    <div class="container">
+        <p class="mb-1 fw-bold">&copy; 2026 Eskişehir Technical University. All Rights Reserved.</p>
+        <p class="text-secondary small">Project developed by: <strong>Fatma Bakır</strong></p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
